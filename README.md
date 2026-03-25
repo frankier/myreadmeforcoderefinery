@@ -1,5 +1,7 @@
 # myreadmeforcoderefinery
 
+[![please replace with alt text](https://img.shields.io/badge/anytext-youlike-blue)](https://example.org) [![please replace with alt text](https://img.shields.io/badge/anytext-youlike-blue)](https://example.org) [![please replace with alt text](https://img.shields.io/badge/anytext-youlike-blue)](https://example.org) [![please replace with alt text](https://img.shields.io/badge/anytext-youlike-blue)](https://example.org)
+
 > [!NOTE]
 > Highlights information that users should take into account, even when skimming.
 
